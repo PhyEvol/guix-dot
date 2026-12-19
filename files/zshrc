@@ -1,0 +1,25 @@
+export PATH="$HOME/.config/guix/current/bin:$PATH"
+
+HISTFILE=~/.zsh_history
+HISTSIZE=10000
+SAVEHIST=10000
+setopt SHARE_HISTORY HIST_IGNORE_DUPS
+
+autoload -Uz compinit && compinit
+
+command -v fastfetch >/dev/null 2>&1 && fastfetch
+command -v starship  >/dev/null 2>&1 && eval "$(starship init zsh)"
+command -v zoxide    >/dev/null 2>&1 && eval "$(zoxide init zsh --cmd cd)"
+command -v fzf       >/dev/null 2>&1 && eval "$(fzf --zsh 2>/dev/null)"
+
+_p="$HOME/.guix-home/profile/share/zsh/plugins"
+[[ -r $_p/zsh-autosuggestions/zsh-autosuggestions.zsh ]] && source $_p/zsh-autosuggestions/zsh-autosuggestions.zsh
+ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE='fg=#949699'
+[[ -r $_p/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh ]] && source $_p/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
+unset _p
+
+if command -v eza >/dev/null 2>&1; then
+  alias ls='eza -lh --group-directories-first --icons=auto'
+  alias lsa='ls -a'
+  alias lt='eza --tree --level=2 --long --icons --git'
+fi

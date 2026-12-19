@@ -1,0 +1,7 @@
+# Config local que no quiero versionar
+files/sway-config
+
+# Artefactos de Guix
+/result
+*.drv
+/.guix-home
