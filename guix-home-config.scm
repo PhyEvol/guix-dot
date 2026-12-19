@@ -1,4 +1,6 @@
 (define-module (guix-home-config)
+	#:use-module (gnu home services desktop)   ; home-dbus-service-type
+	#:use-module (gnu home services sound)     ; home-pipewire-service-type
   #:use-module (gnu home)
   #:use-module (gnu home services)
   #:use-module (gnu home services shells)
@@ -26,7 +28,10 @@
 
     (services
      (append
-      (list
+       (list
+	(service home-dbus-service-type)
+	(service home-pipewire-service-type)
+
        (service home-zsh-service-type
                 (home-zsh-configuration
                  (zshrc (list (local-file "files/zshrc" "zshrc")))))
