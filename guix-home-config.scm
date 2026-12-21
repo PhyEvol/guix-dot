@@ -18,12 +18,15 @@
        "zsh-autosuggestions" "zsh-syntax-highlighting" 
        ;; escritorio
        "sway" "foot" "grim" "slurp" "wl-clipboard" "umbriel"
-       "xdg-desktop-portal-umbriel"
+       "xdg-desktop-portal-umbriel" "luciole"
        "noctalia-shell" "sound-theme-freedesktop"
        ;; fuentes
        "font-iosevka-term"
 	;; Apps
 	"librewolf"
+	;; Sistema
+	"xdg-desktop-portal" "xdg-desktop-portal-gtk" "dbus"   ; para dbus-update-activation-environment
+
        )))
 
     (services
