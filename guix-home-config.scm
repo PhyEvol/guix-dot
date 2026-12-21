@@ -46,9 +46,8 @@
                `(("umbriel/config.toml"
                   ,(local-file "files/umbriel-config.toml" "umbriel-config"))
                  ("foot/foot.ini"
-                  ,(plain-file "foot.ini"
-                               "[main]\nfont=Iosevka Term:size=11\n"))
-                 ("tmux/tmux.conf"
+                  ,(local-file "files/foot.ini" "foot.ini"))                
+		 ("tmux/tmux.conf"
                   ,(plain-file "tmux.conf"
                                "set -g mouse on\nset -g history-limit 50000\nset -g default-terminal screen-256color\n"))
                  ("git/config"
