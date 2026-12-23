@@ -23,7 +23,7 @@
   (packages
    (append (list zsh)
            (specifications->packages
-            (list "neovim" "git" "tmux" "curl"))
+            (list "vim" "git" "tmux" "curl"))
            %base-packages))
 
   (services

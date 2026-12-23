@@ -16,7 +16,7 @@
      (list
       ;; shell y herramientas
       "git" "tmux" "fastfetch" "starship" "zoxide" "fzf" "eza" "btop"
-      "zsh-autosuggestions" "zsh-syntax-highlighting"
+      "zsh-autosuggestions" "zsh-syntax-highlighting" "neovim"
       ;; escritorio
       "foot" "grim" "slurp" "wl-clipboard"
       "umbriel" "xdg-desktop-portal-umbriel" "luciole"
