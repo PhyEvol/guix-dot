@@ -31,8 +31,8 @@
       "librewolf"
       ;; Nvim config
       "ripgrep" "fd"
-      "tree-sitter" "gcc-toolchain"
-      "lua-language-server" "stylua" "shfmt"
+      "tree-sitter-cli" "gcc-toolchain"
+      "lua-language-server" "shfmt"
       "unzip")))
 
    (services
