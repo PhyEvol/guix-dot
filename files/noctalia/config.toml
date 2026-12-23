@@ -1,0 +1,34 @@
+# Noctalia — configuración curada para Guix
+#
+# Se mapea a ~/.config/noctalia/config.toml. Noctalia lee todos los *.toml de
+# esa carpeta y los fusiona; los cambios hechos desde la GUI se guardan en
+# ~/.local/state/noctalia/settings.toml y tienen prioridad sobre este archivo.
+
+[shell]
+font_family = "Iosevka Term"
+corner_radius_scale = 0.0
+
+[shell.animation]
+enabled = true
+speed = 1.0
+
+[theme]
+mode = "dark"
+source = "wallpaper"
+wallpaper_scheme = "m3-monochrome"
+
+[wallpaper]
+enabled = true
+fill_mode = "crop"
+# Vacío = carpeta XDG de imágenes (~/Pictures).
+directory = ""
+transition_duration = 900
+
+[theme.templates]
+enable_builtin_templates = true
+enable_community_templates = false
+# `umbriel` escribe ~/.config/umbriel/noctalia.toml (ya incluido en umbriel-config.toml).
+# `luciole` escribe ~/.config/luciole/colors.toml.
+builtin_ids = ["umbriel", "luciole"]
+# Para usar el template de foot, agregar "foot" acá y el include correspondiente
+# en files/foot.ini. Para GTK/Qt, instalar antes adw-gtk3 / qt6ct.

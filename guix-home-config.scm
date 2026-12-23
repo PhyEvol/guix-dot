@@ -28,7 +28,7 @@
       ;; Fuentes
       "font-iosevka-term" "font-nerd-symbols"
       ;; Apps
-      "librewolf"
+      "librewolf" "yazi"
       ;; Nvim config
       "ripgrep" "fd"
       "tree-sitter-cli" "gcc-toolchain"
