@@ -28,7 +28,12 @@
       ;; Fuentes
       "font-iosevka-term" "font-nerd-symbols"
       ;; Apps
-      "librewolf")))
+      "librewolf"
+      ;; Nvim config
+      "ripgrep" "fd"
+      "tree-sitter" "gcc-toolchain"
+      "lua-language-server" "stylua" "shfmt"
+      "unzip")))
 
    (services
     (append
@@ -54,6 +59,9 @@
       (service home-xdg-configuration-files-service-type
                `(("umbriel/config.toml"
                   ,(local-file "files/umbriel-config.toml" "umbriel-config"))
+                 ("nvim"
+                  ,(local-file "files/nvim" "nvim" #:recursive? #t))
+
                  ("foot/foot.ini"
                   ,(local-file "files/foot.ini" "foot.ini"))
                  ("tmux/tmux.conf"
@@ -81,6 +89,7 @@
                                 "    defaultBranch = main\n"
                                 "[core]\n"
                                 "    editor = nvim\n"))))))
+     
      %base-home-services))))
 
 home-config
