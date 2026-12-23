@@ -37,10 +37,15 @@ BROWSER = "librewolf"
 # Salidas
 # ==============================================================================
 
-# VM (QEMU / virtual). En el portátil se agrega su propia sección [output.eDP-1].
+# VM (QEMU / virtual).
 [output.Virtual-1]
 mode = "1920x1200@60"
 scale = 1.0
+
+# Portátil (Acer Aspire AL14-31P).
+[output.eDP-1]
+mode = "1920x1200@60"
+scale = 1.0667
 
 # ==============================================================================
 # Apariencia
